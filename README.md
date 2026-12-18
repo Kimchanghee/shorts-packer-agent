@@ -184,10 +184,15 @@ docs/                   the player page and the MP4 (GitHub Pages)
 
 ## The 70-second demo
 
-[**Watch it**](https://kimchanghee.github.io/shorts-packer-agent/) (MP4, 1080p, no audio;
-2.4 MB file in `docs/`). It shows a live v1 run in the terminal, the same brief's
-trace in Sentry, the v2 trace, and the 30-run table — nothing redrawn, nothing
-staged.
+[**Watch it**](https://cdn.jsdelivr.net/gh/Kimchanghee/shorts-packer-agent@main/docs/shorts-packer-demo.mp4)
+— MP4, 1920×1080, 70 s, no audio, 2.4 MB (a 1.2 MB 720p cut is in the same
+folder, and it is the one that plays inline in the
+dev.to write-up). It shows a live v1 run in the terminal, the same brief's trace
+in Sentry, the v2 trace, and the 30-run table — nothing redrawn, nothing staged.
+
+`docs/index.html` is a small player page for the file if you want to serve it
+from GitHub Pages (Settings → Pages → branch `main`, folder `/docs`); this repo
+ships the assets either way.
 
 The video is generated from the artifacts in this repo, so it can be rebuilt:
 
