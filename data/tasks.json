@@ -1,0 +1,42 @@
+[
+  {
+    "id": "t1",
+    "product_id": "p-1001",
+    "platform": "youtube-shorts",
+    "duration_s": 18,
+    "tone": "calm, hands-on, no hype",
+    "goal": "show the mount being used one-handed while walking"
+  },
+  {
+    "id": "t2",
+    "product_id": "p-1003",
+    "platform": "instagram-reels",
+    "duration_s": 15,
+    "tone": "direct, first person",
+    "goal": "explain the two-part mic in one breath and end on the charging case"
+  },
+  {
+    "id": "t3",
+    "product_id": "p-1004",
+    "platform": "youtube-shorts",
+    "duration_s": 22,
+    "tone": "practical, gear-review voice",
+    "goal": "fold, unfold, and the leg that turns into a monopod"
+  },
+  {
+    "id": "t4",
+    "product_id": "p-1002",
+    "platform": "tiktok",
+    "duration_s": 15,
+    "tone": "quick, demo-first",
+    "goal": "before/after of the same face with and without the diffuser"
+  },
+  {
+    "id": "t5",
+    "product_id": "p-1005",
+    "platform": "youtube-shorts",
+    "duration_s": 20,
+    "tone": "deadpan, useful",
+    "goal": "read a line wrong once, then get it right on the second take"
+  }
+]

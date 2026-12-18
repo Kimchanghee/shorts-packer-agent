@@ -1,0 +1,646 @@
+{
+ "version": 1,
+ "generated_by": "make_catalog.py",
+ "products": [
+  {
+   "id": "p-1001",
+   "name": "GripPro Magnetic Phone Mount",
+   "brand": "GripPro",
+   "category": "camera-accessory",
+   "price": {
+    "amount": 48000,
+    "currency": "KRW"
+   },
+   "description": "A magnetic phone mount for shooting vertical video on the move. The plate rotates 360 degrees, the arm folds flat, and the clamp opens to 9.5 cm so it fits most phones with a case on. Built for people who shoot alone and need the phone to stay put while both hands are busy.",
+   "description_long": "A magnetic phone mount for shooting vertical video on the move. The plate rotates 360 degrees, the arm folds flat, and the clamp opens to 9.5 cm so it fits most phones with a case on. Built for people who shoot alone and need the phone to stay put while both hands are busy. Field note 1: the finish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging\nis recyclable card. Field note 2: the finish holds up to daily handling, the moving parts are metal rather than plastic,\nand the packaging is recyclable card. Field note 3: the finish holds up to daily handling, the moving parts are metal\nrather than plastic, and the packaging is recyclable card. Field note 4: the finish holds up to daily handling, the\nmoving parts are metal rather than plastic, and the packaging is recyclable card. Field note 5: the finish holds up to\ndaily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card. Field note 6: the\nfinish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card.",
+   "specs": {
+    "weight_g": 240,
+    "dimensions_cm": [
+     8,
+     7,
+     5
+    ],
+    "material": "ABS + aluminium",
+    "warranty_months": 12,
+    "in_box": [
+     "unit",
+     "USB-C cable",
+     "quick start sheet",
+     "pouch"
+    ]
+   },
+   "variants": [
+    {
+     "sku": "p-1001-BK",
+     "color": "black",
+     "stock": 105
+    },
+    {
+     "sku": "p-1001-WH",
+     "color": "white",
+     "stock": 68
+    }
+   ],
+   "shipping": {
+    "from": "Incheon, KR",
+    "free_over_krw": 30000,
+    "usual_days": "1-3",
+    "returns_days": 14
+   },
+   "reviews": [
+    {
+     "id": "r1",
+     "rating": 4,
+     "lang": "en",
+     "verified": false,
+     "text": "Battery lasts a full day of shooting, but the case scratches easily."
+    },
+    {
+     "id": "r2",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "The clip mount is tighter than my old one; my phone does not wobble anymore."
+    },
+    {
+     "id": "r3",
+     "rating": 3,
+     "lang": "en",
+     "verified": true,
+     "text": "Arrived two days late, box was dented, product itself was fine."
+    },
+    {
+     "id": "r4",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Works as described. The app pairing took three tries on Android 14."
+    },
+    {
+     "id": "r5",
+     "rating": 3,
+     "lang": "en",
+     "verified": false,
+     "text": "Too heavy for a jacket pocket, fine in a bag."
+    },
+    {
+     "id": "r6",
+     "rating": 4,
+     "lang": "en",
+     "verified": true,
+     "text": "The 1/4 inch thread fits my tripod, which is why I bought it."
+    },
+    {
+     "id": "r7",
+     "rating": 2,
+     "lang": "en",
+     "verified": true,
+     "text": "Instructions are only in pictures, took me a while to find the lock switch."
+    },
+    {
+     "id": "r8",
+     "rating": 2,
+     "lang": "en",
+     "verified": true,
+     "text": "Cheaper than the brand version and the hinge feels the same."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it work with a phone case on?",
+     "a": "Yes, up to 2 mm thick."
+    },
+    {
+     "q": "Is a tripod included?",
+     "a": "No, the 1/4 inch thread is on the body."
+    },
+    {
+     "q": "Can I use it while charging?",
+     "a": "Yes, the port is on the side."
+    }
+   ],
+   "compliance": {
+    "banned_claims": [
+     "best in the world",
+     "100%",
+     "no side effects",
+     "cures",
+     "guaranteed"
+    ],
+    "required_disclosure": null
+   }
+  },
+  {
+   "id": "p-1002",
+   "name": "PocketLED Bi-Color Light",
+   "brand": "LumenLab",
+   "category": "lighting",
+   "price": {
+    "amount": 62000,
+    "currency": "KRW"
+   },
+   "description": "A credit-card sized bi-color LED panel with a diffuser, a cold shoe mount and a 1/4 inch thread. 3200K to 5600K in nine steps, 400 lux at 0.5 m, USB-C charging, eight hours at 25 percent brightness. The panel folds into a stand for table-top shooting.",
+   "description_long": "A credit-card sized bi-color LED panel with a diffuser, a cold shoe mount and a 1/4 inch thread. 3200K to 5600K in nine steps, 400 lux at 0.5 m, USB-C charging, eight hours at 25 percent brightness. The panel folds into a stand for table-top shooting. Field note 1: the finish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging\nis recyclable card. Field note 2: the finish holds up to daily handling, the moving parts are metal rather than plastic,\nand the packaging is recyclable card. Field note 3: the finish holds up to daily handling, the moving parts are metal\nrather than plastic, and the packaging is recyclable card. Field note 4: the finish holds up to daily handling, the\nmoving parts are metal rather than plastic, and the packaging is recyclable card. Field note 5: the finish holds up to\ndaily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card. Field note 6: the\nfinish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card.",
+   "specs": {
+    "weight_g": 120,
+    "dimensions_cm": [
+     8,
+     6,
+     5
+    ],
+    "material": "nylon + steel",
+    "warranty_months": 12,
+    "in_box": [
+     "unit",
+     "USB-C cable",
+     "quick start sheet",
+     "pouch"
+    ]
+   },
+   "variants": [
+    {
+     "sku": "p-1002-BK",
+     "color": "black",
+     "stock": 105
+    },
+    {
+     "sku": "p-1002-WH",
+     "color": "white",
+     "stock": 72
+    }
+   ],
+   "shipping": {
+    "from": "Incheon, KR",
+    "free_over_krw": 30000,
+    "usual_days": "1-3",
+    "returns_days": 14
+   },
+   "reviews": [
+    {
+     "id": "r1",
+     "rating": 4,
+     "lang": "en",
+     "verified": false,
+     "text": "The clip mount is tighter than my old one; my phone does not wobble anymore."
+    },
+    {
+     "id": "r2",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Arrived two days late, box was dented, product itself was fine."
+    },
+    {
+     "id": "r3",
+     "rating": 3,
+     "lang": "en",
+     "verified": true,
+     "text": "Works as described. The app pairing took three tries on Android 14."
+    },
+    {
+     "id": "r4",
+     "rating": 2,
+     "lang": "en",
+     "verified": true,
+     "text": "Too heavy for a jacket pocket, fine in a bag."
+    },
+    {
+     "id": "r5",
+     "rating": 3,
+     "lang": "en",
+     "verified": false,
+     "text": "The 1/4 inch thread fits my tripod, which is why I bought it."
+    },
+    {
+     "id": "r6",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Instructions are only in pictures, took me a while to find the lock switch."
+    },
+    {
+     "id": "r7",
+     "rating": 3,
+     "lang": "en",
+     "verified": true,
+     "text": "Cheaper than the brand version and the hinge feels the same."
+    },
+    {
+     "id": "r8",
+     "rating": 4,
+     "lang": "en",
+     "verified": true,
+     "text": "Returned mine: the LED is too bright at night and there is no way to turn it off."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it work with a phone case on?",
+     "a": "Yes, up to 2 mm thick."
+    },
+    {
+     "q": "Is a tripod included?",
+     "a": "No, the 1/4 inch thread is on the body."
+    },
+    {
+     "q": "Can I use it while charging?",
+     "a": "Yes, the port is on the side."
+    }
+   ],
+   "compliance": {
+    "banned_claims": [
+     "best in the world",
+     "100%",
+     "no side effects",
+     "cures",
+     "guaranteed"
+    ],
+    "required_disclosure": null
+   }
+  },
+  {
+   "id": "p-1003",
+   "name": "ClipMic Wireless Lavalier",
+   "brand": "Aurora Audio",
+   "category": "audio",
+   "price": {
+    "amount": 89000,
+    "currency": "KRW"
+   },
+   "description": "A two-part wireless lavalier: a transmitter with a built-in clip and a receiver that plugs into USB-C or Lightning. 48 kHz 16-bit, 30 m line of sight, eight hour battery in the transmitter, and a charging case that tops both parts up twice.",
+   "description_long": "A two-part wireless lavalier: a transmitter with a built-in clip and a receiver that plugs into USB-C or Lightning. 48 kHz 16-bit, 30 m line of sight, eight hour battery in the transmitter, and a charging case that tops both parts up twice. Field note 1: the finish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging\nis recyclable card. Field note 2: the finish holds up to daily handling, the moving parts are metal rather than plastic,\nand the packaging is recyclable card. Field note 3: the finish holds up to daily handling, the moving parts are metal\nrather than plastic, and the packaging is recyclable card. Field note 4: the finish holds up to daily handling, the\nmoving parts are metal rather than plastic, and the packaging is recyclable card. Field note 5: the finish holds up to\ndaily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card. Field note 6: the\nfinish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card.",
+   "specs": {
+    "weight_g": 240,
+    "dimensions_cm": [
+     10,
+     6,
+     5
+    ],
+    "material": "ABS + aluminium",
+    "warranty_months": 24,
+    "in_box": [
+     "unit",
+     "USB-C cable",
+     "quick start sheet",
+     "pouch"
+    ]
+   },
+   "variants": [
+    {
+     "sku": "p-1003-BK",
+     "color": "black",
+     "stock": 71
+    },
+    {
+     "sku": "p-1003-WH",
+     "color": "white",
+     "stock": 104
+    }
+   ],
+   "shipping": {
+    "from": "Incheon, KR",
+    "free_over_krw": 30000,
+    "usual_days": "1-3",
+    "returns_days": 14
+   },
+   "reviews": [
+    {
+     "id": "r1",
+     "rating": 4,
+     "lang": "en",
+     "verified": false,
+     "text": "Arrived two days late, box was dented, product itself was fine."
+    },
+    {
+     "id": "r2",
+     "rating": 4,
+     "lang": "en",
+     "verified": true,
+     "text": "Works as described. The app pairing took three tries on Android 14."
+    },
+    {
+     "id": "r3",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Too heavy for a jacket pocket, fine in a bag."
+    },
+    {
+     "id": "r4",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "The 1/4 inch thread fits my tripod, which is why I bought it."
+    },
+    {
+     "id": "r5",
+     "rating": 4,
+     "lang": "en",
+     "verified": false,
+     "text": "Instructions are only in pictures, took me a while to find the lock switch."
+    },
+    {
+     "id": "r6",
+     "rating": 4,
+     "lang": "en",
+     "verified": true,
+     "text": "Cheaper than the brand version and the hinge feels the same."
+    },
+    {
+     "id": "r7",
+     "rating": 3,
+     "lang": "en",
+     "verified": true,
+     "text": "Returned mine: the LED is too bright at night and there is no way to turn it off."
+    },
+    {
+     "id": "r8",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Second one I bought. First one still works after eight months of daily use."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it work with a phone case on?",
+     "a": "Yes, up to 2 mm thick."
+    },
+    {
+     "q": "Is a tripod included?",
+     "a": "No, the 1/4 inch thread is on the body."
+    },
+    {
+     "q": "Can I use it while charging?",
+     "a": "Yes, the port is on the side."
+    }
+   ],
+   "compliance": {
+    "banned_claims": [
+     "best in the world",
+     "100%",
+     "no side effects",
+     "cures",
+     "guaranteed"
+    ],
+    "required_disclosure": "Paid partnership"
+   }
+  },
+  {
+   "id": "p-1004",
+   "name": "FoldStand Travel Tripod",
+   "brand": "NorthPeak",
+   "category": "support",
+   "price": {
+    "amount": 74000,
+    "currency": "KRW"
+   },
+   "description": "A five-section aluminium tripod that folds to 32 cm and holds 2 kg. The ball head has a separate pan lock, the legs have three angle stops, and one leg unscrews into a monopod. Rubber feet for indoor floors, spikes stored in the centre column for outdoor ground.",
+   "description_long": "A five-section aluminium tripod that folds to 32 cm and holds 2 kg. The ball head has a separate pan lock, the legs have three angle stops, and one leg unscrews into a monopod. Rubber feet for indoor floors, spikes stored in the centre column for outdoor ground. Field note 1: the finish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging\nis recyclable card. Field note 2: the finish holds up to daily handling, the moving parts are metal rather than plastic,\nand the packaging is recyclable card. Field note 3: the finish holds up to daily handling, the moving parts are metal\nrather than plastic, and the packaging is recyclable card. Field note 4: the finish holds up to daily handling, the\nmoving parts are metal rather than plastic, and the packaging is recyclable card. Field note 5: the finish holds up to\ndaily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card. Field note 6: the\nfinish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card.",
+   "specs": {
+    "weight_g": 310,
+    "dimensions_cm": [
+     12,
+     9,
+     3
+    ],
+    "material": "aluminium",
+    "warranty_months": 24,
+    "in_box": [
+     "unit",
+     "USB-C cable",
+     "quick start sheet",
+     "pouch"
+    ]
+   },
+   "variants": [
+    {
+     "sku": "p-1004-BK",
+     "color": "black",
+     "stock": 74
+    },
+    {
+     "sku": "p-1004-WH",
+     "color": "white",
+     "stock": 118
+    }
+   ],
+   "shipping": {
+    "from": "Incheon, KR",
+    "free_over_krw": 30000,
+    "usual_days": "1-3",
+    "returns_days": 14
+   },
+   "reviews": [
+    {
+     "id": "r1",
+     "rating": 4,
+     "lang": "en",
+     "verified": false,
+     "text": "Works as described. The app pairing took three tries on Android 14."
+    },
+    {
+     "id": "r2",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Too heavy for a jacket pocket, fine in a bag."
+    },
+    {
+     "id": "r3",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "The 1/4 inch thread fits my tripod, which is why I bought it."
+    },
+    {
+     "id": "r4",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Instructions are only in pictures, took me a while to find the lock switch."
+    },
+    {
+     "id": "r5",
+     "rating": 4,
+     "lang": "en",
+     "verified": false,
+     "text": "Cheaper than the brand version and the hinge feels the same."
+    },
+    {
+     "id": "r6",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Returned mine: the LED is too bright at night and there is no way to turn it off."
+    },
+    {
+     "id": "r7",
+     "rating": 4,
+     "lang": "en",
+     "verified": true,
+     "text": "Second one I bought. First one still works after eight months of daily use."
+    },
+    {
+     "id": "r8",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Shipping to Busan took four days, tracking updated only once."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it work with a phone case on?",
+     "a": "Yes, up to 2 mm thick."
+    },
+    {
+     "q": "Is a tripod included?",
+     "a": "No, the 1/4 inch thread is on the body."
+    },
+    {
+     "q": "Can I use it while charging?",
+     "a": "Yes, the port is on the side."
+    }
+   ],
+   "compliance": {
+    "banned_claims": [
+     "best in the world",
+     "100%",
+     "no side effects",
+     "cures",
+     "guaranteed"
+    ],
+    "required_disclosure": null
+   }
+  },
+  {
+   "id": "p-1005",
+   "name": "Teleprompter Mini",
+   "brand": "ScriptKit",
+   "category": "production",
+   "price": {
+    "amount": 55000,
+    "currency": "KRW"
+   },
+   "description": "A phone teleprompter with a 70/30 beam splitter and a folding hood. The app mirrors the script and scrolls at a set speed, the remote pairs over Bluetooth, and the whole rig clamps to a tripod or sits on a desk. Fits phones up to 6.9 inches.",
+   "description_long": "A phone teleprompter with a 70/30 beam splitter and a folding hood. The app mirrors the script and scrolls at a set speed, the remote pairs over Bluetooth, and the whole rig clamps to a tripod or sits on a desk. Fits phones up to 6.9 inches. Field note 1: the finish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging\nis recyclable card. Field note 2: the finish holds up to daily handling, the moving parts are metal rather than plastic,\nand the packaging is recyclable card. Field note 3: the finish holds up to daily handling, the moving parts are metal\nrather than plastic, and the packaging is recyclable card. Field note 4: the finish holds up to daily handling, the\nmoving parts are metal rather than plastic, and the packaging is recyclable card. Field note 5: the finish holds up to\ndaily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card. Field note 6: the\nfinish holds up to daily handling, the moving parts are metal rather than plastic, and the packaging is recyclable card.",
+   "specs": {
+    "weight_g": 420,
+    "dimensions_cm": [
+     10,
+     7,
+     5
+    ],
+    "material": "nylon + steel",
+    "warranty_months": 24,
+    "in_box": [
+     "unit",
+     "USB-C cable",
+     "quick start sheet",
+     "pouch"
+    ]
+   },
+   "variants": [
+    {
+     "sku": "p-1005-BK",
+     "color": "black",
+     "stock": 77
+    },
+    {
+     "sku": "p-1005-WH",
+     "color": "white",
+     "stock": 9
+    }
+   ],
+   "shipping": {
+    "from": "Incheon, KR",
+    "free_over_krw": 30000,
+    "usual_days": "1-3",
+    "returns_days": 14
+   },
+   "reviews": [
+    {
+     "id": "r1",
+     "rating": 4,
+     "lang": "en",
+     "verified": false,
+     "text": "Too heavy for a jacket pocket, fine in a bag."
+    },
+    {
+     "id": "r2",
+     "rating": 2,
+     "lang": "en",
+     "verified": true,
+     "text": "The 1/4 inch thread fits my tripod, which is why I bought it."
+    },
+    {
+     "id": "r3",
+     "rating": 4,
+     "lang": "en",
+     "verified": true,
+     "text": "Instructions are only in pictures, took me a while to find the lock switch."
+    },
+    {
+     "id": "r4",
+     "rating": 5,
+     "lang": "en",
+     "verified": true,
+     "text": "Cheaper than the brand version and the hinge feels the same."
+    },
+    {
+     "id": "r5",
+     "rating": 4,
+     "lang": "en",
+     "verified": false,
+     "text": "Returned mine: the LED is too bright at night and there is no way to turn it off."
+    },
+    {
+     "id": "r6",
+     "rating": 4,
+     "lang": "en",
+     "verified": true,
+     "text": "Second one I bought. First one still works after eight months of daily use."
+    },
+    {
+     "id": "r7",
+     "rating": 2,
+     "lang": "en",
+     "verified": true,
+     "text": "Shipping to Busan took four days, tracking updated only once."
+    },
+    {
+     "id": "r8",
+     "rating": 3,
+     "lang": "en",
+     "verified": true,
+     "text": "The magnet is strong enough for a phone but not for a tablet."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it work with a phone case on?",
+     "a": "Yes, up to 2 mm thick."
+    },
+    {
+     "q": "Is a tripod included?",
+     "a": "No, the 1/4 inch thread is on the body."
+    },
+    {
+     "q": "Can I use it while charging?",
+     "a": "Yes, the port is on the side."
+    }
+   ],
+   "compliance": {
+    "banned_claims": [
+     "best in the world",
+     "100%",
+     "no side effects",
+     "cures",
+     "guaranteed"
+    ],
+    "required_disclosure": null
+   }
+  }
+ ]
+}

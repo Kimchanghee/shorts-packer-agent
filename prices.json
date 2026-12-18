@@ -1,0 +1,9 @@
+{
+  "_note": "Published list prices from the provider for the model actually run (Google AI Studio, Gemini Developer API pricing page, checked 2026-12-18: $1.50 per 1M input tokens, $9.00 per 1M output tokens for gemini-3.5-flash). Anything not listed shows as n/a.",
+  "models": {
+    "gemini-3.5-flash": {
+      "input_per_mtok": 1.5,
+      "output_per_mtok": 9.0
+    }
+  }
+}

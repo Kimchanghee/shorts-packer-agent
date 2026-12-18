@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+results/runs-*.jsonl
+results/summary-*.md
+!results/runs-final.jsonl
+!results/summary-final.md
+results/trace-dump.jsonl
