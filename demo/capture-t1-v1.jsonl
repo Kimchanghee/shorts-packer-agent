@@ -1,0 +1,151 @@
+{
+  "command": "python demo/record_demo.py --task t1 --mode v1",
+  "recorded_at": "2026-12-18T11:07:07+0900",
+  "sentry": false,
+  "run": {
+    "task_id": "t1",
+    "mode": "v1",
+    "release": "shorts-packer@0.1.0",
+    "model": "gemini-3.5-flash",
+    "metrics": {
+      "task_id": "t1",
+      "mode": "v1",
+      "model": "gemini-3.5-flash",
+      "provider": "openai",
+      "release": "shorts-packer@0.1.0",
+      "environment": "gemini-3.5-flash",
+      "turns": 5,
+      "tool_calls": 4,
+      "duplicate_tool_calls": 0,
+      "broken_tool_calls": 0,
+      "repaired_arguments": 0,
+      "cache_hits": 0,
+      "tool_result_chars": 4293,
+      "largest_tool_result_chars": 3459,
+      "input_tokens": 9917,
+      "output_tokens": 264,
+      "total_tokens": 10181,
+      "latency_ms": 13792.7,
+      "stop_reason": "final",
+      "final_chars": 350,
+      "trace_id": "46956f47d53a4d478ebce369ea930cd7",
+      "conversation_id": "short-t1-fdc78b94",
+      "finished_at": "2026-12-18T02:06:53+00:00"
+    },
+    "trace_id": "46956f47d53a4d478ebce369ea930cd7",
+    "final_text": "HOOK (0-2s): Filming solo while walking usually means endless phone wobble.\nBODY:\nThe GripPro Mount holds your phone firm, even with a case.\nIts metal hinge lets you adjust angles one-handed on the move.\nThe arm folds flat for easy storage.\nCTA (last 2s): Try the GripPro Mount today.\nON-SCREEN: GripPro Magnetic Mount: One-handed control on the move"
+  },
+  "lines": [
+    {
+      "t": 0.0,
+      "kind": "cmd",
+      "text": "$ python demo/record_demo.py --task t1 --mode v1"
+    },
+    {
+      "t": 0.0,
+      "kind": "head",
+      "text": "ShortsPacker · t1 · v1 · shorts-packer@0.1.0 · gemini-3.5-flash"
+    },
+    {
+      "t": 1.91,
+      "kind": "chat",
+      "text": "turn 1  chat gemini-3.5-flash  ->  532 in / 23 out  (1.78s)  fetch_product",
+      "turn": true,
+      "prompt_tokens": 532,
+      "output_tokens": 23,
+      "seconds": 1.78,
+      "tools": [
+        "fetch_product"
+      ]
+    },
+    {
+      "t": 1.91,
+      "kind": "tool",
+      "text": "       fetch_product({\"product_id\": \"p-1001\"})  ->  3,459 chars",
+      "tool": "fetch_product",
+      "chars": 3459,
+      "repaired": false
+    },
+    {
+      "t": 2.95,
+      "kind": "chat",
+      "text": "turn 2  chat gemini-3.5-flash  ->  1.8K in / 29 out  (1.04s)  get_review_sample",
+      "turn": true,
+      "prompt_tokens": 1776,
+      "output_tokens": 29,
+      "seconds": 1.04,
+      "tools": [
+        "get_review_sample"
+      ]
+    },
+    {
+      "t": 2.95,
+      "kind": "tool",
+      "text": "       get_review_sample({\"product_id\": \"p-1001\", \"n\": 4})  ->  559 chars",
+      "tool": "get_review_sample",
+      "chars": 559,
+      "repaired": false
+    },
+    {
+      "t": 4.25,
+      "kind": "chat",
+      "text": "turn 3  chat gemini-3.5-flash  ->  2.0K in / 17 out  (1.29s)  timing_plan",
+      "turn": true,
+      "prompt_tokens": 2018,
+      "output_tokens": 17,
+      "seconds": 1.29,
+      "tools": [
+        "timing_plan"
+      ]
+    },
+    {
+      "t": 4.25,
+      "kind": "tool",
+      "text": "       timing_plan({\"duration_s\": 18})  ->  180 chars",
+      "tool": "timing_plan",
+      "chars": 180,
+      "repaired": false
+    },
+    {
+      "t": 10.21,
+      "kind": "chat",
+      "text": "turn 4  chat gemini-3.5-flash  ->  2.2K in / 103 out  (5.96s)  check_claims",
+      "turn": true,
+      "prompt_tokens": 2158,
+      "output_tokens": 103,
+      "seconds": 5.96,
+      "tools": [
+        "check_claims"
+      ]
+    },
+    {
+      "t": 10.21,
+      "kind": "tool",
+      "text": "       check_claims({\"product_id\": \"p-1001\", \"draft\": \"HOOK (0-2s): Filming solo whil...)  ->  95 chars",
+      "tool": "check_claims",
+      "chars": 95,
+      "repaired": false
+    },
+    {
+      "t": 13.92,
+      "kind": "chat",
+      "text": "turn 5  chat gemini-3.5-flash  ->  3.4K in / 92 out  (3.71s)  (text answer)",
+      "turn": true,
+      "prompt_tokens": 3433,
+      "output_tokens": 92,
+      "seconds": 3.71,
+      "tools": []
+    },
+    {
+      "t": 13.98,
+      "kind": "final",
+      "text": "HOOK (0-2s): Filming solo while walking usually means endless phone wobble.\nBODY:\nThe GripPro Mount holds your phone firm, even with a case.\nIts metal hinge lets you adjust angles one-handed on the move.\nThe arm folds flat for easy storage.\nCTA (last 2s): Try the GripPro Mount today.\nON-SCREEN: GripPro Magnetic Mount: One-handed control on the move"
+    },
+    {
+      "t": 13.98,
+      "kind": "summary",
+      "text": "5 model calls · 4 tool calls · 9,917 input tokens · 4,293 tool-result chars · 13.8s"
+    }
+  ],
+  "duration_s": 13.978999148001094
+}

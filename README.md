@@ -174,7 +174,35 @@ results/
   runs-final.jsonl      the 30 real runs behind the numbers (2026-12-18)
   summary-final.md      the before/after table computed from those records
 screenshots/            Sentry screenshots from the same project
+demo/
+  record_demo.py        run one task, print + timestamp every step
+  render_video.py       timeline + results + screenshots -> MP4
+  capture-t1-v1.jsonl   the live runs used in the video, as recorded
+  capture-t1-v2.jsonl
+docs/                   the player page and the MP4 (GitHub Pages)
 ```
+
+## The 70-second demo
+
+[**Watch it**](https://kimchanghee.github.io/shorts-packer-agent/) (MP4, 1080p, no audio;
+2.4 MB file in `docs/`). It shows a live v1 run in the terminal, the same brief's
+trace in Sentry, the v2 trace, and the 30-run table — nothing redrawn, nothing
+staged.
+
+The video is generated from the artifacts in this repo, so it can be rebuilt:
+
+```bash
+# 1) record one real run as a timeline (needs a model; tracing off by default)
+python demo/record_demo.py --task t1 --mode v1
+# 2) render the video from that timeline + results/ + screenshots/
+python demo/render_video.py --out demo/shorts-packer-demo.mp4
+```
+
+`demo/record_demo.py` prints one line per model call and per tool call as it
+happens and writes `demo/capture-<task>-<mode>.jsonl` with the second each line
+landed. `demo/render_video.py` replays that timeline at 1×, and reads the medians
+straight out of `results/summary-final.md`, so the numbers on screen cannot drift
+from the numbers in the table.
 
 ## What this repo deliberately does not contain
 

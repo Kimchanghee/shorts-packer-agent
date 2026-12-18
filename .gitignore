@@ -7,3 +7,7 @@ results/summary-*.md
 !results/runs-final.jsonl
 !results/summary-final.md
 results/trace-dump.jsonl
+
+# render outputs (the video that ships lives in docs/)
+demo/*.mp4
+demo/shorts-packer-demo-*.png

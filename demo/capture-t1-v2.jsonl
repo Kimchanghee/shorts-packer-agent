@@ -1,0 +1,129 @@
+{
+  "command": "python demo/record_demo.py --task t1 --mode v2",
+  "recorded_at": "2026-12-18T11:07:25+0900",
+  "sentry": false,
+  "run": {
+    "task_id": "t1",
+    "mode": "v2",
+    "release": "shorts-packer@0.2.0",
+    "model": "gemini-3.5-flash",
+    "metrics": {
+      "task_id": "t1",
+      "mode": "v2",
+      "model": "gemini-3.5-flash",
+      "provider": "openai",
+      "release": "shorts-packer@0.2.0",
+      "environment": "gemini-3.5-flash",
+      "turns": 3,
+      "tool_calls": 4,
+      "duplicate_tool_calls": 0,
+      "broken_tool_calls": 0,
+      "repaired_arguments": 0,
+      "cache_hits": 0,
+      "tool_result_chars": 1134,
+      "largest_tool_result_chars": 477,
+      "input_tokens": 3702,
+      "output_tokens": 267,
+      "total_tokens": 3969,
+      "latency_ms": 15334.4,
+      "stop_reason": "final",
+      "final_chars": 333,
+      "trace_id": "03b06110fbe44f65ac7b64d6068278ca",
+      "conversation_id": "short-t1-69d1e31e",
+      "finished_at": "2026-12-18T02:07:09+00:00"
+    },
+    "trace_id": "03b06110fbe44f65ac7b64d6068278ca",
+    "final_text": "HOOK (0-2s): Shooting smooth footage while walking used to feel clumsy.\nBODY:\nWith the GripPro Magnetic Mount, you can snap your phone in with one hand.\nThe tight clip and aluminium frame keep your setup steady on the move.\nCTA (last 2s): Try the GripPro Mount today.\nON-SCREEN: One-handed video mount for steady shots while walking."
+  },
+  "lines": [
+    {
+      "t": 0.0,
+      "kind": "cmd",
+      "text": "$ python demo/record_demo.py --task t1 --mode v2"
+    },
+    {
+      "t": 0.0,
+      "kind": "head",
+      "text": "ShortsPacker · t1 · v2 · shorts-packer@0.2.0 · gemini-3.5-flash"
+    },
+    {
+      "t": 5.41,
+      "kind": "chat",
+      "text": "turn 1  chat gemini-3.5-flash  ->  532 in / 69 out  (5.39s)  fetch_product, get_review_sample, timing_plan",
+      "turn": true,
+      "prompt_tokens": 532,
+      "output_tokens": 69,
+      "seconds": 5.39,
+      "tools": [
+        "fetch_product",
+        "get_review_sample",
+        "timing_plan"
+      ]
+    },
+    {
+      "t": 5.42,
+      "kind": "tool",
+      "text": "       fetch_product({\"product_id\": \"p-1001\"})  ->  477 chars",
+      "tool": "fetch_product",
+      "chars": 477,
+      "repaired": false
+    },
+    {
+      "t": 5.42,
+      "kind": "tool",
+      "text": "       get_review_sample({\"product_id\": \"p-1001\", \"n\": 4})  ->  382 chars",
+      "tool": "get_review_sample",
+      "chars": 382,
+      "repaired": false
+    },
+    {
+      "t": 5.42,
+      "kind": "tool",
+      "text": "       timing_plan({\"duration_s\": 18})  ->  180 chars",
+      "tool": "timing_plan",
+      "chars": 180,
+      "repaired": false
+    },
+    {
+      "t": 9.86,
+      "kind": "chat",
+      "text": "turn 2  chat gemini-3.5-flash  ->  1.2K in / 114 out  (4.44s)  check_claims",
+      "turn": true,
+      "prompt_tokens": 1155,
+      "output_tokens": 114,
+      "seconds": 4.44,
+      "tools": [
+        "check_claims"
+      ]
+    },
+    {
+      "t": 9.86,
+      "kind": "tool",
+      "text": "       check_claims({\"product_id\": \"p-1001\", \"draft\": \"HOOK (0-2s): Shooting smooth f...)  ->  95 chars",
+      "tool": "check_claims",
+      "chars": 95,
+      "repaired": false
+    },
+    {
+      "t": 15.35,
+      "kind": "chat",
+      "text": "turn 3  chat gemini-3.5-flash  ->  2.0K in / 84 out  (5.50s)  (text answer)",
+      "turn": true,
+      "prompt_tokens": 2015,
+      "output_tokens": 84,
+      "seconds": 5.5,
+      "tools": []
+    },
+    {
+      "t": 15.49,
+      "kind": "final",
+      "text": "HOOK (0-2s): Shooting smooth footage while walking used to feel clumsy.\nBODY:\nWith the GripPro Magnetic Mount, you can snap your phone in with one hand.\nThe tight clip and aluminium frame keep your setup steady on the move.\nCTA (last 2s): Try the GripPro Mount today.\nON-SCREEN: One-handed video mount for steady shots while walking."
+    },
+    {
+      "t": 15.49,
+      "kind": "summary",
+      "text": "3 model calls · 4 tool calls · 3,702 input tokens · 1,134 tool-result chars · 15.3s"
+    }
+  ],
+  "duration_s": 15.485260985999048
+}

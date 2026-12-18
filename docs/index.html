@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShortsPacker demo — where 35% of the input tokens went</title>
+<meta name="description" content="A 70-second demo: the same ShortsPacker agent run as v1 and v2, and the Sentry traces that show where 35% of its input tokens were going.">
+<meta property="og:title" content="ShortsPacker demo — where 35% of the input tokens went">
+<meta property="og:description" content="One product listing re-read on every turn. A live run, the Sentry timeline, and the 30-run medians.">
+<meta property="og:video" content="shorts-packer-demo.mp4">
+<meta property="og:image" content="poster.jpg">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(120% 90% at 80% 0%, #1a1430 0%, #0a0c10 55%, #10151d 100%);
+    color: #e6ebf2; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 32px 20px;
+  }
+  main { width: min(1040px, 100%); }
+  .kicker { letter-spacing: .18em; font-size: 12px; font-weight: 700; color: #a78bfa; text-transform: uppercase; margin: 0 0 12px; }
+  h1 { font-size: clamp(22px, 3.2vw, 34px); line-height: 1.2; margin: 0 0 10px; font-weight: 700; }
+  p.sub { margin: 0 0 22px; color: #8b95a5; font-size: 15px; }
+  .frame { background: #0b0e14; border: 1px solid #232b36; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.55); }
+  video { display: block; width: 100%; height: auto; background: #000; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; padding: 14px 18px; border-top: 1px solid #1c232d; color: #8b95a5; font-size: 13px; }
+  .meta a { color: #c4b5fd; text-decoration: none; }
+  .meta a:hover { text-decoration: underline; }
+  .dot { width: 3px; height: 3px; border-radius: 50%; background: #3a4453; }
+  footer { margin-top: 18px; color: #6e7888; font-size: 13px; }
+  footer a { color: #8b95a5; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Sentry Agent Tracing Challenge</p>
+  <h1>Where 35% of my agent's input tokens went</h1>
+  <p class="sub">ShortsPacker, 70 seconds: a live run of the first harness, the same run in the Sentry timeline, and the 30-run medians behind the write-up.</p>
+
+  <div class="frame">
+    <video controls preload="metadata" poster="poster.jpg" playsinline>
+      <source src="shorts-packer-demo.mp4" type="video/mp4">
+      <p>Your browser cannot play the video. <a href="shorts-packer-demo.mp4">Download the MP4</a>.</p>
+    </video>
+    <div class="meta">
+      <span>1:09 · 1920×1080</span>
+      <span class="dot"></span>
+      <span>no audio</span>
+      <span class="dot"></span>
+      <span><a href="https://github.com/Kimchanghee/shorts-packer-agent">code</a></span>
+      <span class="dot"></span>
+      <span><a href="https://github.com/Kimchanghee/shorts-packer-agent/blob/main/results/summary-final.md">results/summary-final.md</a></span>
+      <span class="dot"></span>
+      <span><a href="https://dev.to/kimchanghee">write-up on dev.to</a></span>
+    </div>
+  </div>
+
+  <footer>
+    Recorded 2026-12-18 against gemini-3.5-flash. Every number is from a real run: the terminal is
+    <code>demo/record_demo.py</code> playing back at 1×, the traces are the Sentry project
+    <code>waiym / shorts-packer</code>, and the table is the median of 30 runs.
+  </footer>
+</main>
+</body>
+</html>
