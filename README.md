@@ -20,6 +20,20 @@ invoke_agent ShortsPacker          gen_ai.invoke_agent
 └── ...                            one run = one trace = one conversation
 ```
 
+## Results at a glance
+
+From the 30-run benchmark on 2026-12-18 (`gemini-3.5-flash`, v1 vs v2, 5 briefs × 2 harness versions × 3 repeats):
+
+- Input tokens per run (p50): 9,835 -> 6,385 (-35.1%)
+- Tool result chars per run (p50): 4,224 -> 1,134 (-73.2%)
+- p95 latency: 25,966.0 -> 20,593.4 ms (-20.7%)
+- p50 latency: 17,704.9 -> 16,927.1 ms (-4.4%)
+- Cost per run (p50): $0.017204 -> $0.012299 (-28.5%)
+- All 30 runs ended with a final script. Full table and sources below.
+
+The technical write-up with the span tree, code and SDK notes is at
+<https://kimchanghee.github.io/writing/llm-agent-tracing-benchmark.html>.
+
 ## What the 2026-12-18 run measured
 
 30 runs (5 briefs × 2 harness versions × 3 repeats) against `gemini-3.5-flash`
@@ -214,3 +228,7 @@ from the numbers in the table.
 No screenshots and no numbers from a model that was not run. Any figure in the
 post has to come from `results/runs-*.jsonl` produced by a real endpoint, and
 any image has to come from the Sentry project those runs went to.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
